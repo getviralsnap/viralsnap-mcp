@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.getviralsnap/viralsnap-mcp",
+  "title": "ViralSnap MCP Server",
+  "description": "Local-first MCP server for ViralSnap: audit hooks, plan TikTok slideshows & Hook + Demo videos.",
+  "websiteUrl": "https://getviralsnap.com",
+  "repository": {
+    "url": "https://github.com/getviralsnap/viralsnap-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "viralsnap-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

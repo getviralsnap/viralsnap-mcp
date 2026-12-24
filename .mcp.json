@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "viralsnap": {
+      "command": "npx",
+      "args": ["-y", "viralsnap-mcp"]
+    }
+  }
+}

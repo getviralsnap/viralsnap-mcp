@@ -1,0 +1,65 @@
+{
+  "name": "viralsnap-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.getviralsnap/viralsnap-mcp",
+  "description": "Local-first MCP server for ViralSnap: audit short-form hooks with the 10-family taxonomy, plan 3-angle TikTok/IG slideshows, design Hook + Demo A/B video batches, and run pre-publish creative guardrail checks.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mirrorstate Labs, Inc. <support@getviralsnap.com>",
+  "homepage": "https://getviralsnap.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getviralsnap/viralsnap-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/getviralsnap/viralsnap-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "viralsnap",
+    "tiktok",
+    "instagram-reels",
+    "short-form-video",
+    "ugc",
+    "slideshow",
+    "hooks",
+    "creative-strategy"
+  ],
+  "bin": {
+    "viralsnap-mcp": "./dist/index.js"
+  },
+  "main": "./dist/server.js",
+  "types": "./dist/server.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/server.d.ts",
+      "import": "./dist/server.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json && chmod +x dist/index.js",
+    "test": "vitest run",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^5.1.2"
+  }
+}
