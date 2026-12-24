@@ -1,8 +1,16 @@
 # ViralSnap MCP Server (`viralsnap-mcp`)
 
-A **100% local-first** Model Context Protocol (MCP) server for [ViralSnap](https://getviralsnap.com) — the editorial AI short-form creative studio for DTC e-commerce brands, TikTok Shop sellers, indie app founders, and short-form creators.
+[![npm version](https://img.shields.io/npm/v/viralsnap-mcp)](https://www.npmjs.com/package/viralsnap-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-058E5B.svg)](./LICENSE)
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.getviralsnap%2Fviralsnap--mcp-111211)](https://registry.modelcontextprotocol.io)
 
-Audit opening hooks against ViralSnap’s [10-Family Hook Taxonomy](https://getviralsnap.com/resources/instagram-reel-hook-taxonomy), plan 3-angle [TikTok & Instagram slideshows](https://getviralsnap.com/features/tiktok-slideshow-generator), structure 3–5 A/B [Hook + Demo short-form video](https://getviralsnap.com/features/hook-demo-video-maker) batches, and run pre-publish creative compliance checks directly inside Claude, Cursor, Codex, or any MCP-compatible client — with **zero API keys, zero login, zero telemetry, and zero external network calls**.
+<a href="https://glama.ai/mcp/servers/getviralsnap/viralsnap-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/getviralsnap/viralsnap-mcp/badge" alt="ViralSnap MCP server" />
+</a>
+
+A **100% local-first** Model Context Protocol (MCP) server for [ViralSnap](https://getviralsnap.com) ([Interactive MCP Guide →](https://getviralsnap.com/mcp)) — the editorial AI short-form creative studio for DTC e-commerce brands, TikTok Shop sellers, indie app founders, and short-form creators.
+
+Audit opening hooks against ViralSnap’s [10-Family Hook Taxonomy](https://getviralsnap.com/resources/instagram-reel-hook-taxonomy), plan 3-angle [TikTok & Instagram slideshows](https://getviralsnap.com/features/tiktok-slideshow-generator), structure 3–5 A/B [Hook + Demo short-form video](https://getviralsnap.com/features/hook-demo-video-maker) batches, and run pre-publish creative compliance checks directly inside Claude, Grok Build, Codex, or any MCP-compatible client — with **zero API keys, zero login, zero telemetry, and zero external network calls**.
 
 ---
 
@@ -39,7 +47,7 @@ Audit opening hooks against ViralSnap’s [10-Family Hook Taxonomy](https://getv
 
 ## Quick Start & Client Configuration
 
-Requires **Node.js >= 20**.
+Requires **Node.js >= 20**. Full interactive setup guide at [https://getviralsnap.com/mcp](https://getviralsnap.com/mcp).
 
 ### Claude Desktop
 
@@ -72,9 +80,9 @@ command = "npx"
 args = ["-y", "viralsnap-mcp"]
 ```
 
-### Cursor
+### Grok Build
 
-Add to `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (global):
+Add to your project or global `mcp.json`:
 
 ```json
 {
@@ -119,11 +127,13 @@ docker run --rm -i viralsnap-mcp
 
 ## Links & Support
 
+- **ViralSnap MCP Guide**: [https://getviralsnap.com/mcp](https://getviralsnap.com/mcp)
 - **ViralSnap Studio**: [https://getviralsnap.com](https://getviralsnap.com)
 - **TikTok Slideshow Generator**: [https://getviralsnap.com/features/tiktok-slideshow-generator](https://getviralsnap.com/features/tiktok-slideshow-generator)
 - **Hook + Demo Video Maker**: [https://getviralsnap.com/features/hook-demo-video-maker](https://getviralsnap.com/features/hook-demo-video-maker)
 - **10-Family Hook Taxonomy Guide**: [https://getviralsnap.com/resources/instagram-reel-hook-taxonomy](https://getviralsnap.com/resources/instagram-reel-hook-taxonomy)
 - **Instagram Reel Analyzer**: [https://getviralsnap.com/analyze](https://getviralsnap.com/analyze)
+- **Glama Listing**: [https://glama.ai/mcp/servers/getviralsnap/viralsnap-mcp](https://glama.ai/mcp/servers/getviralsnap/viralsnap-mcp)
 - **Support**: support@getviralsnap.com
 
 ## License
