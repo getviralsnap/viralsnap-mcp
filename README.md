@@ -3,6 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/viralsnap-mcp)](https://www.npmjs.com/package/viralsnap-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-058E5B.svg)](./LICENSE)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.getviralsnap%2Fviralsnap--mcp-111211)](https://registry.modelcontextprotocol.io)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/getviralsnap/viralsnap-mcp)
 
 <a href="https://glama.ai/mcp/servers/getviralsnap/viralsnap-mcp">
   <img width="380" height="200" src="https://glama.ai/mcp/servers/getviralsnap/viralsnap-mcp/badge" alt="ViralSnap MCP server" />
@@ -134,6 +135,7 @@ docker run --rm -i viralsnap-mcp
 - **10-Family Hook Taxonomy Guide**: [https://getviralsnap.com/resources/instagram-reel-hook-taxonomy](https://getviralsnap.com/resources/instagram-reel-hook-taxonomy)
 - **Instagram Reel Analyzer**: [https://getviralsnap.com/analyze](https://getviralsnap.com/analyze)
 - **Glama Listing**: [https://glama.ai/mcp/servers/getviralsnap/viralsnap-mcp](https://glama.ai/mcp/servers/getviralsnap/viralsnap-mcp)
+- **MCPServers.org Listing**: [https://mcpservers.org/servers/getviralsnap/viralsnap-mcp](https://mcpservers.org/servers/getviralsnap/viralsnap-mcp)
 - **Support**: support@getviralsnap.com
 
 ## License
